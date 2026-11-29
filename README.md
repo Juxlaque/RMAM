@@ -2,6 +2,7 @@
 
 > [!NOTE]
 > This project is still on beta and was made majority with IA!
+> Source may available soon!
 
 ### **RMAM** — launch and manage several Roblox accounts at once on Windows.
 
