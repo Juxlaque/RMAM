@@ -1,5 +1,19 @@
 # Roblox Multiple Account Manager
 
+<p align="center">
+    <img src="Cover/github.png" alt="Logo RMAM">
+</p>
+
+<p align="center">
+  <a title="Download RMAM" href="https://github.com/Juxlaque/RMAM/releases/download/v1.0.0/RMAM.exe">
+    <img alt="Download" src="Cover/download.png" width="275" height="100">
+  </a>
+
+  <a title="Discord" href="https://discord.gg/StNWvKABq6">
+    <img alt="Discord" src="Cover/discord.png" width="275" height="100">
+  </a>
+</p>
+
 > [!NOTE]
 > This project is still on beta and was made majority with IA!
 > Source may available soon!
